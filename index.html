@@ -10,12 +10,7 @@
 <meta property="og:image" content="main.jpg">
 <meta name="theme-color" content="#244230">
 <style>
-/* VOICE occasion, hushed and dignified: a letter for elders
-   IDEA the invitation letter from the video, opened: cream sheet with wax seal on forest green
-   PICTURE his portrait in an arch between two сэргэ, 85 medallion on its base
-   COLOUR forest #244230 ground, cream #f3ecdc sheet, gold #b58f4a rules, burgundy seal accent
-   TYPE Lora (display + text), Montserrat for small labels
-   LAYOUT one centred letter column (max 620px) on green; same on phone, green margins shrink */
+
 @font-face{font-family:Lora;src:url(Lora.ttf) format("truetype");font-weight:400 700;font-display:swap}
 @font-face{font-family:Lora;src:url(Lora-Italic.ttf) format("truetype");font-weight:400 700;font-style:italic;font-display:swap}
 @font-face{font-family:Mont;src:url(Montserrat.ttf) format("truetype");font-weight:400 700;font-display:swap}
@@ -223,11 +218,10 @@ footer{text-align:center;color:#a9bba7;font:13px/1.5 Mont,Arial,sans-serif;paddi
 
 <script>
 {
-  /* ====== НАСТРОЙКИ — меняются здесь ====== */
-  // 1) Адрес веб-приложения Google Apps Script (заканчивается на /exec). См. ИНСТРУКЦИЯ.md
+  
   const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz_vhlTPHa_YnzjFbGehrvF-4k61wBm_uWSVSJiGEpsd5BLGMSYhlRVeaWHqfVhjh0l/exec';
-  // 2) Для кнопки «Каартаҕа көрүү»: город/село + адрес. Пусто = кнопки не будет.
-  const MAP_QUERY = 'Якутск, ул. Советская, 53, кафе Встреча';  // например: 'Якутск, ул. Советская, 53, кафе Встреча'
+ 
+  const MAP_QUERY = 'Якутск, ул. Советская, 53, кафе Встреча';  
   const MAX_EXTRA = 10;
   /* ======================================== */
 
@@ -307,8 +301,7 @@ footer{text-align:center;color:#a9bba7;font:13px/1.5 Mont,Arial,sans-serif;paddi
       return;
     } catch (e) {
       if (e.server) throw e;
-      // Если браузер не дал прочитать ответ (CORS), отправляем ещё раз «вслепую».
-      // Повтор не создаст дубль: скрипт обновляет строку с тем же id.
+     
       await fetch(SCRIPT_URL, { method: 'POST', body, mode: 'no-cors' });
     }
   }
