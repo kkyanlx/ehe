@@ -7,10 +7,21 @@
 <meta name="description" content="Саввинов Владимир Иванович 85 сааһын туолар үбүлүөйүгэр ыҥырыы. Ахсынньы 19 күнэ, 17:00, кафе «Встреча».">
 <meta property="og:title" content="Ыҥырыы сурук — Саввинов Владимир Иванович, 85">
 <meta property="og:description" content="Ахсынньы 19 күнэ, 17:00 ч. · кафе «Встреча», ул. Советская, 53">
-<meta property="og:image" content="main.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kkyanlx.github.io/ehe/">
+<meta property="og:image" content="https://kkyanlx.github.io/ehe/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kkyanlx.github.io/ehe/og.jpg">
 <meta name="theme-color" content="#244230">
 <style>
-
+/* VOICE occasion, hushed and dignified: a letter for elders
+   IDEA the invitation letter from the video, opened: cream sheet with wax seal on forest green
+   PICTURE his portrait in an arch between two сэргэ, 85 medallion on its base
+   COLOUR forest #244230 ground, cream #f3ecdc sheet, gold #b58f4a rules, burgundy seal accent
+   TYPE Lora (display + text), Montserrat for small labels
+   LAYOUT one centred letter column (max 620px) on green; same on phone, green margins shrink */
 @font-face{font-family:Lora;src:url(Lora.ttf) format("truetype");font-weight:400 700;font-display:swap}
 @font-face{font-family:Lora;src:url(Lora-Italic.ttf) format("truetype");font-weight:400 700;font-style:italic;font-display:swap}
 @font-face{font-family:Mont;src:url(Montserrat.ttf) format("truetype");font-weight:400 700;font-display:swap}
@@ -112,11 +123,57 @@ input[type=text]:focus{outline:3px solid color-mix(in srgb,var(--green) 30%,tran
 .phone a{color:var(--green);font-weight:600;font-size:22px;text-decoration:none;white-space:nowrap}
 .phone .lab{color:var(--gold);display:block;margin-bottom:4px}
 footer{text-align:center;color:#a9bba7;font:13px/1.5 Mont,Arial,sans-serif;padding:6px 16px calc(28px + env(safe-area-inset-bottom,0px))}
-@media(min-width:700px){.gal figure{flex-basis:62%}.details{margin-inline:0}}
+@media(min-width:700px){.details{margin-inline:0}}
+/* countdown */
+.count{display:inline-block;margin-top:14px;padding:8px 18px;border-radius:999px;background:color-mix(in srgb,var(--goldl) 18%,transparent);border:1px solid color-mix(in srgb,var(--goldl) 55%,transparent);color:var(--cream);font-size:18px}
+.count b{color:var(--goldl);font-size:22px}
+/* photo stack */
+.stack{position:relative;height:clamp(360px,105vw,500px);margin:6px 0 10px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.stack figure{position:absolute;left:50%;top:50%;margin:0;background:#fffdf8;padding:10px;box-shadow:0 10px 26px rgba(30,40,30,.22);outline:1px solid var(--line);outline-offset:-5px;transform:translate(-50%,-50%) rotate(var(--r,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s;cursor:pointer}
+.stack img{display:block;max-width:min(78vw,430px);max-height:calc(clamp(360px,105vw,500px) - 70px);width:auto;height:auto}
+.stack figure.out{transform:translate(-160%,-46%) rotate(-18deg);opacity:0}
+.stack figure.in{transform:translate(60%,-46%) rotate(14deg);opacity:0;transition:none}
+.tap{text-align:center;color:var(--soft);font-size:15px;margin:0 0 8px}
+/* floating answer button */
+.fab{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translate(-50%,0);z-index:20;display:flex;align-items:center;gap:10px;min-height:56px;padding:10px 26px;border-radius:999px;background:var(--wine);color:#fff;border:2px solid var(--goldl);font:600 19px/1.1 Lora,Georgia,serif;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.35);transition:opacity .3s,transform .3s;white-space:nowrap}
+.fab svg{width:20px;height:20px}
+.fab.off{opacity:0;transform:translate(-50%,24px);pointer-events:none}
+/* envelope intro */
+#intro{position:fixed;inset:0;z-index:50;background:var(--green) radial-gradient(120% 70% at 50% 30%,#33573f 0%,#244230 55%,#1b3325 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(24px,5vh,44px);padding:24px 16px;transition:opacity .7s;cursor:pointer}
+#intro.gone{opacity:0;pointer-events:none}
+#intro h2{color:var(--cream);font-style:italic;font-weight:500;font-size:clamp(40px,11vw,60px);margin:0;transition:opacity .6s,transform .8s}
+.env{position:relative;width:min(86vw,440px);aspect-ratio:880/580;perspective:1200px}
+.env img{position:absolute;display:block;max-width:none}
+.e-back{inset:0;width:100%;height:100%;border-radius:3px;box-shadow:0 16px 40px rgba(0,0,0,.4)}
+.e-card{left:4.5%;width:91%;top:5%;z-index:2;box-shadow:0 4px 14px rgba(0,0,0,.2);transition:transform 1s cubic-bezier(.3,.9,.3,1)}
+.e-pocket{inset:0;width:100%;height:100%;z-index:3}
+.e-flap{position:absolute;left:0;top:0;width:100%;height:56%;z-index:4;transform-origin:50% 0;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.5,0,.3,1)}
+.e-flap img{width:100%;height:100%;left:0;top:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.e-flap .in{transform:rotateX(180deg)}
+.e-seal{width:24%;left:38%;top:38%;z-index:5;transition:transform .5s,opacity .5s}
+.skip{color:#cbd6c3;font:15px/1.3 Mont,Arial,sans-serif;background:none;border:0;padding:12px;cursor:pointer}
+#intro.s1 .e-seal{transform:scale(1.35) rotate(-20deg);opacity:0}
+#intro.s2 .e-flap{transform:rotateX(-180deg)}
+#intro.s3 .e-flap{z-index:1}
+#intro.s3 .e-card{transform:translateY(-58%)}
+#intro.s3 h2{opacity:0;transform:translateY(-20px)}
+body.locked{overflow:hidden}
 @media(prefers-reduced-motion:no-preference){.gal{scroll-behavior:smooth}}
 </style>
 </head>
 <body>
+<div id="intro" hidden>
+  <h2>Ыҥырыы сурук</h2>
+  <div class="env" aria-hidden="true">
+    <img class="e-back" src="env_back.png" alt="">
+    <img class="e-card" src="env_card.png" alt="">
+    <img class="e-pocket" src="env_pocket.png" alt="">
+    <div class="e-flap"><img class="out" src="env_flap.png" alt=""><img class="in" src="env_flap_in.png" alt=""></div>
+    <img class="e-seal" src="seal.png" alt="">
+  </div>
+  <button class="skip" type="button">Арыйарга баттааҥ</button>
+</div>
+<a class="fab off" id="fab" href="#rsvp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Хоруйдааҥ</a>
 <div class="band" aria-hidden="true"></div>
 <div class="wrap">
 <main class="letter">
@@ -145,7 +202,7 @@ footer{text-align:center;color:#a9bba7;font:13px/1.5 Mont,Arial,sans-serif;paddi
 
   <section class="details" aria-label="Күнэ, бириэмэтэ, сирэ">
     <img class="ros" src="rosette_light.png" alt="">
-    <div class="d-row"><div class="lab">Күнэ-дьыла</div><div class="val">Ахсынньы 19 күнэ</div><div class="sub">2026 сыл</div></div>
+    <div class="d-row"><div class="lab">Күнэ-дьыла</div><div class="val">Ахсынньы 19 күнэ</div><div class="sub">2026 сыл</div><div class="count" id="count" hidden></div></div>
     <div class="d-row"><div class="lab">Бириэмэтэ</div><div class="val">17:00 ч.</div></div>
     <div class="d-row"><div class="lab">Буолар сирэ</div><div class="val">кафе «Встреча»</div><div class="sub">ул. Советская, 53</div>
       <div class="acts" id="mapActs" hidden><a class="btn btn-ghost" id="mapLink" href="#" target="_blank" rel="noopener">Каартаҕа көрүү</a></div>
@@ -154,12 +211,13 @@ footer{text-align:center;color:#a9bba7;font:13px/1.5 Mont,Arial,sans-serif;paddi
 
   <section aria-label="Хаартыскалар">
     <h2>Олох суола</h2>
-    <div class="gal" id="gal" tabindex="0" aria-label="Хаартыскалар">
-      <figure><img src="p1.jpg" alt="Владимир Иванович эдэр сааһыгар" loading="lazy"></figure>
-      <figure><img src="p2.jpg" alt="Владимир Иванович үлэтигэр" loading="lazy"></figure>
-      <figure><img src="p3.jpg" alt="Владимир Иванович ысыахха" loading="lazy"></figure>
-      <figure><img src="p4.jpg" alt="Владимир Иванович сэргэ аттыгар" loading="lazy"></figure>
-      <figure><img src="p5.jpg" alt="Владимир Иванович кэргэнинээн" loading="lazy"></figure>
+    <p class="tap">Хаартыскаҕа баттааҥ эбэтэр сыҕарытыҥ</p>
+    <div class="stack" id="stack" tabindex="0" aria-label="Хаартыскалар" aria-roledescription="карусель">
+      <figure style="--r:-3deg"><img src="p1.jpg" alt="Владимир Иванович эдэр сааһыгар"></figure>
+      <figure style="--r:2.5deg"><img src="p2.jpg" alt="Владимир Иванович үлэтигэр" loading="lazy"></figure>
+      <figure style="--r:-2deg"><img src="p3.jpg" alt="Владимир Иванович ысыахха" loading="lazy"></figure>
+      <figure style="--r:3deg"><img src="p4.jpg" alt="Владимир Иванович сэргэ аттыгар" loading="lazy"></figure>
+      <figure style="--r:-1.5deg"><img src="p5.jpg" alt="Владимир Иванович кэргэнинээн" loading="lazy"></figure>
     </div>
     <div class="galnav">
       <button class="round" id="prev" type="button" aria-label="Иннинээҕи">‹</button>
@@ -173,7 +231,7 @@ footer{text-align:center;color:#a9bba7;font:13px/1.5 Mont,Arial,sans-serif;paddi
     <p class="h2sub">Ыалдьыттары былаанныырбытыгар хоруйгут наада</p>
     <div class="rsvp">
       <form id="form" novalidate>
-        <p class="note" id="notConf" hidden>Форма ещё не подключена к Google Таблице — вставьте адрес скрипта в SCRIPT_URL (см. ИНСТРУКЦИЯ.md). Ответы сейчас никуда не уйдут.</p>
+        <p class="note" id="notConf" hidden>Форма ещё не подключена к Google Таблице — вставьте адрес скрипта в файл config.js (см. ИНСТРУКЦИЯ.md). Ответы сейчас никуда не уйдут.</p>
         <div class="field">
           <label for="name">Ааккыт, араспаанньаҕыт</label>
           <input type="text" id="name" name="name" autocomplete="name" maxlength="120" placeholder="Холобур: Иванова Мария">
@@ -216,14 +274,14 @@ footer{text-align:center;color:#a9bba7;font:13px/1.5 Mont,Arial,sans-serif;paddi
 </div>
 <footer>Ахсынньы 19, 2026 · кафе «Встреча»</footer>
 
+<script src="config.js"></script>
 <script>
 {
-  
-  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz_vhlTPHa_YnzjFbGehrvF-4k61wBm_uWSVSJiGEpsd5BLGMSYhlRVeaWHqfVhjh0l/exec';
- 
-  const MAP_QUERY = 'Якутск, ул. Советская, 53, кафе Встреча';  
+  /* Настройки (адрес таблицы, карта) — в файле config.js */
+  const CFG = window.EHE_CONFIG || {};
+  const SCRIPT_URL = String(CFG.SCRIPT_URL || '');
+  const MAP_QUERY = String(CFG.MAP_QUERY || '');
   const MAX_EXTRA = 10;
-  /* ======================================== */
 
   const $ = id => document.getElementById(id);
   const configured = /^https:\/\/script\.google\.com\/.+\/exec$/.test(SCRIPT_URL.trim());
@@ -233,17 +291,94 @@ footer{text-align:center;color:#a9bba7;font:13px/1.5 Mont,Arial,sans-serif;paddi
     $('mapActs').hidden = false;
   }
 
-  // ---- gallery ----
-  const gal = $('gal'), figs = [...gal.children], dots = $('dots');
-  dots.innerHTML = figs.map(() => '<span></span>').join('');
-  const cur = () => { const c = gal.scrollLeft + gal.clientWidth / 2; let b = 0, d = 1e9; figs.forEach((f, i) => { const m = f.offsetLeft + f.offsetWidth / 2, dd = Math.abs(m - c); if (dd < d) { d = dd; b = i; } }); return b; };
-  const mark = () => { const i = cur(); [...dots.children].forEach((s, k) => s.classList.toggle('on', k === i)); };
-  const go = i => figs[Math.max(0, Math.min(figs.length - 1, i))].scrollIntoView({ inline: 'center', block: 'nearest' });
-  $('prev').onclick = () => go(cur() - 1);
-  $('next').onclick = () => go(cur() + 1);
-  gal.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur() - 1); } if (e.key === 'ArrowRight') { e.preventDefault(); go(cur() + 1); } });
-  gal.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
-  mark();
+  // ---- countdown (Якутск, UTC+9) ----
+  {
+    const ev = Date.UTC(2026, 11, 19);                 // день праздника
+    const n = new Date(Date.now() + 9 * 3600e3);       // «сейчас» по-якутски
+    const today = Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate());
+    const days = Math.round((ev - today) / 864e5);
+    const el = $('count');
+    if (days > 1) { el.innerHTML = 'Үбүлүөйгэ <b></b> хонук хаалла'; el.querySelector('b').textContent = days; el.hidden = false; }
+    else if (days === 1) { el.textContent = 'Үбүлүөй — сарсын!'; el.hidden = false; }
+    else if (days === 0) { el.textContent = 'Бүгүн! 17:00 ч. күүтэбит'; el.hidden = false; }
+  }
+
+  // ---- photo stack ----
+  const stack = $('stack'), dots = $('dots');
+  let order = [...stack.children];                     // order[0] — верхняя
+  const N = order.length;
+  dots.innerHTML = order.map(() => '<span></span>').join('');
+  let busy = false;
+  function layout() {
+    order.forEach((f, i) => { f.style.zIndex = N - i; });
+    const top = order[0], idx = [...stack.children].indexOf(top);
+    [...dots.children].forEach((d, k) => d.classList.toggle('on', k === idx));
+  }
+  function next() {
+    if (busy) return; busy = true;
+    const top = order[0];
+    top.classList.add('out');
+    setTimeout(() => {
+      order.push(order.shift());
+      top.classList.remove('out'); layout(); busy = false;
+    }, 420);
+  }
+  function prev() {
+    if (busy) return; busy = true;
+    const last = order.pop(); order.unshift(last);
+    last.classList.add('in'); layout();
+    last.getBoundingClientRect();
+    last.classList.remove('in');
+    setTimeout(() => { busy = false; }, 450);
+  }
+  $('next').onclick = next; $('prev').onclick = prev;
+  stack.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); next(); } if (e.key === 'ArrowLeft') { e.preventDefault(); prev(); } });
+  let sx = null, sy = null;
+  stack.addEventListener('pointerdown', e => { sx = e.clientX; sy = e.clientY; });
+  stack.addEventListener('pointerup', e => {
+    if (sx === null) return;
+    const dx = e.clientX - sx, dy = e.clientY - sy; sx = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { dx < 0 ? next() : prev(); }
+    else if (Math.abs(dx) < 8 && Math.abs(dy) < 8) next();
+  });
+  stack.addEventListener('pointercancel', () => { sx = null; });
+  layout();
+
+  // ---- envelope intro (once per visit) ----
+  const intro = $('intro');
+  let seen = false; try { seen = sessionStorage.getItem('ehe85_intro') === '1'; } catch (e) {}
+  const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const timers = [];
+  function endIntro() {
+    timers.forEach(clearTimeout);
+    intro.classList.add('gone'); document.body.classList.remove('locked');
+    try { sessionStorage.setItem('ehe85_intro', '1'); } catch (e) {}
+    setTimeout(() => { intro.hidden = true; updateFab(); }, 750);
+  }
+  if (!seen && !reduce) {
+    intro.hidden = false; document.body.classList.add('locked');
+    intro.addEventListener('click', endIntro);
+    const at = (ms, fn) => timers.push(setTimeout(fn, ms));
+    at(900, () => intro.classList.add('s1'));
+    at(1400, () => intro.classList.add('s2'));
+    at(2250, () => intro.classList.add('s3'));
+    at(3700, endIntro);
+  }
+
+  // ---- floating «Хоруйдааҥ» ----
+  const fab = $('fab');
+  let rsvpVisible = false;
+  function answered() { try { const r = JSON.parse(localStorage.getItem('ehe85_rsvp') || 'null'); return !!(r && r.name); } catch (e) { return false; } }
+  function updateFab() {
+    const show = intro.hidden && !rsvpVisible && !answered() && window.scrollY > 200;
+    fab.classList.toggle('off', !show);
+  }
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => { rsvpVisible = es[0].isIntersecting; updateFab(); }, { rootMargin: '0px 0px -10% 0px' });
+    io.observe($('rsvp'));
+  }
+  window.addEventListener('scroll', updateFab, { passive: true });
+  fab.addEventListener('click', e => { e.preventDefault(); $('rsvp').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); setTimeout(() => $('name').focus({ preventScroll: true }), 700); });
 
   // ---- RSVP ----
   const KEY = 'ehe85_rsvp';
@@ -301,7 +436,8 @@ footer{text-align:center;color:#a9bba7;font:13px/1.5 Mont,Arial,sans-serif;paddi
       return;
     } catch (e) {
       if (e.server) throw e;
-     
+      // Если браузер не дал прочитать ответ (CORS), отправляем ещё раз «вслепую».
+      // Повтор не создаст дубль: скрипт обновляет строку с тем же id.
       await fetch(SCRIPT_URL, { method: 'POST', body, mode: 'no-cors' });
     }
   }
@@ -319,7 +455,7 @@ footer{text-align:center;color:#a9bba7;font:13px/1.5 Mont,Arial,sans-serif;paddi
     const btn = $('send'); btn.disabled = true; btn.textContent = 'Ыытыллар…';
     try {
       await post({ id: rec.id, name: rec.name, coming: rec.coming ? 'yes' : 'no', extra: rec.extra });
-      save(rec); showDone(rec);
+      save(rec); showDone(rec); updateFab();
     } catch (err) {
       showErr('Ыытыллыбата. Интернеккитин көрөн баран хатылааҥ, эбэтэр эрийиҥ:', true);
     } finally {
