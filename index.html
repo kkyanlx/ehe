@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="sah">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ыҥырыы сурук · Саввинов Владимир Иванович 85</title>
+<meta name="description" content="Саввинов Владимир Иванович 85 сааһын туолар үбүлүөйүгэр ыҥырыы. Ахсынньы 19 күнэ, 17:00, кафе «Встреча».">
+<meta property="og:title" content="Ыҥырыы сурук — Саввинов Владимир Иванович, 85">
+<meta property="og:description" content="Ахсынньы 19 күнэ, 17:00 ч. · кафе «Встреча», ул. Советская, 53">
+<meta property="og:image" content="main.jpg">
+<meta name="theme-color" content="#244230">
+<style>
+/* VOICE occasion, hushed and dignified: a letter for elders
+   IDEA the invitation letter from the video, opened: cream sheet with wax seal on forest green
+   PICTURE his portrait in an arch between two сэргэ, 85 medallion on its base
+   COLOUR forest #244230 ground, cream #f3ecdc sheet, gold #b58f4a rules, burgundy seal accent
+   TYPE Lora (display + text), Montserrat for small labels
+   LAYOUT one centred letter column (max 620px) on green; same on phone, green margins shrink */
+@font-face{font-family:Lora;src:url(Lora.ttf) format("truetype");font-weight:400 700;font-display:swap}
+@font-face{font-family:Lora;src:url(Lora-Italic.ttf) format("truetype");font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:Mont;src:url(Montserrat.ttf) format("truetype");font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--green:#244230;--green2:#3a5c44;--cream:#f3ecdc;--paper:#f8f3e8;--gold:#b58f4a;--goldl:#d6b670;--ink:#2c382e;--soft:#56645a;--wine:#701a22;--line:color-mix(in srgb,var(--gold) 55%,transparent)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--green) radial-gradient(120% 70% at 50% 0%,#33573f 0%,#244230 55%,#1b3325 100%) fixed;color:var(--ink);font:18px/1.6 Lora,Georgia,"Times New Roman",serif;overflow-x:clip}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+.band{height:clamp(54px,9vw,78px);background:url(band_gold.png) center/auto 100% repeat-x;opacity:.85;margin-top:calc(env(safe-area-inset-top,0px) + 14px)}
+.wrap{padding:28px max(4vw,12px,env(safe-area-inset-right,0px)) 22px max(4vw,12px,env(safe-area-inset-left,0px))}
+.letter{position:relative;max-width:620px;margin:0 auto;background:var(--paper);border-radius:4px;box-shadow:0 18px 50px rgba(0,0,0,.35);padding:64px clamp(18px,6vw,48px) 44px}
+.letter::before{content:"";position:absolute;inset:12px;border:1.5px solid var(--gold);pointer-events:none}
+.letter::after{content:"";position:absolute;inset:18px;border:1px solid var(--line);pointer-events:none}
+.corner{position:absolute;width:clamp(70px,18vw,110px);pointer-events:none;z-index:1}
+.c1{top:0;left:0}.c2{top:0;right:0;transform:scaleX(-1)}.c3{bottom:0;left:0;transform:scaleY(-1)}.c4{bottom:0;right:0;transform:scale(-1,-1)}
+.seal{position:absolute;top:-46px;left:50%;width:104px;transform:translateX(-50%);z-index:2}
+section{position:relative;z-index:2}
+.title{font-style:italic;font-weight:500;color:var(--green);text-align:center;font-size:clamp(40px,10vw,58px);line-height:1.05;letter-spacing:-.01em;margin:6px 0 26px}
+.hero{display:grid;grid-template-columns:clamp(34px,9vw,50px) minmax(0,1fr) clamp(34px,9vw,50px);align-items:end;gap:clamp(8px,3vw,22px);max-width:460px;margin:0 auto}
+.serge{height:auto;width:100%}
+.arch{position:relative;padding:9px;border:1.5px solid var(--gold);border-radius:999px 999px 4px 4px}
+.arch::after{content:"";position:absolute;inset:-7px;border:1px solid var(--green);border-radius:999px 999px 6px 6px;opacity:.6}
+.arch img{width:100%;aspect-ratio:7/9;object-fit:cover;object-position:50% 30%;border-radius:999px 999px 2px 2px}
+.medal{width:clamp(112px,30vw,150px);aspect-ratio:1;margin:-58px auto 0;border-radius:50%;background:var(--green);box-shadow:0 0 0 7px var(--paper),0 10px 24px rgba(0,0,0,.25);display:grid;place-content:center;text-align:center;position:relative}
+.medal::before{content:"";position:absolute;inset:8px;border:2px solid var(--goldl);border-radius:50%}
+.medal b{font-weight:600;color:var(--cream);font-size:clamp(50px,13vw,66px);line-height:1}
+.medal span{font:600 12px/1 Mont,Arial,sans-serif;letter-spacing:.35em;color:var(--goldl);margin-top:6px;padding-left:.35em}
+.name{text-align:center;margin:20px 0 6px}
+.name small{display:block;font-size:clamp(24px,6vw,30px);color:var(--ink)}
+.name strong{display:block;font-size:clamp(28px,7.4vw,38px);font-weight:600;color:var(--green);line-height:1.15}
+.vig{width:100%;max-width:520px;margin:28px auto}
+.vig.flip{transform:scaleY(-1)}
+.text{text-align:center}
+.text p{margin:0 0 14px}
+.text .lead{font-size:clamp(19px,4.6vw,21px)}
+.text .lead b{color:var(--green);font-weight:700;white-space:nowrap}
+.text .soft{font-style:italic;color:var(--soft)}
+.div{display:flex;align-items:center;gap:12px;margin:18px auto;max-width:300px;color:var(--gold)}
+.div::before,.div::after{content:"";flex:1;height:1.5px;background:currentColor}
+.div i{width:12px;height:12px;background:currentColor;transform:rotate(45deg)}
+.details{background:var(--green);color:var(--cream);border-radius:6px;padding:30px 20px 26px;margin:30px -6px;text-align:center;position:relative;overflow:hidden}
+.details .ros{width:86px;margin:0 auto 10px}
+.d-row{padding:14px 0;border-top:1px solid color-mix(in srgb,var(--goldl) 40%,transparent)}
+.d-row:first-of-type{border-top:0}
+.lab{font:600 13px/1.2 Mont,Arial,sans-serif;letter-spacing:.14em;color:var(--goldl);text-transform:uppercase}
+.val{font-size:clamp(28px,7.5vw,36px);font-weight:600;line-height:1.2;margin-top:6px}
+.sub{color:#cbd6c3;font-size:19px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 22px;border-radius:999px;font:600 17px/1.2 Lora,Georgia,serif;text-decoration:none;cursor:pointer;border:2px solid transparent}
+.btn-ghost{border-color:var(--goldl);color:var(--cream);background:transparent}
+.btn-ghost:hover{background:color-mix(in srgb,var(--goldl) 18%,transparent)}
+h2{font-weight:600;color:var(--green);text-align:center;font-size:clamp(28px,7vw,34px);line-height:1.15;margin:36px 0 6px}
+.h2sub{text-align:center;color:var(--soft);margin:0 0 18px;font-size:17px}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 18px;margin:0 -4px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 84%;scroll-snap-align:center;margin:0;background:#fffdf8;padding:10px;box-shadow:0 8px 20px rgba(30,40,30,.18);outline:1px solid var(--line);outline-offset:-5px}
+.gal img{width:100%;height:clamp(260px,72vw,420px);object-fit:cover;object-position:50% 30%}
+.galnav{display:flex;justify-content:center;gap:14px;align-items:center}
+.round{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--gold);background:var(--paper);color:var(--green);font-size:22px;cursor:pointer;display:grid;place-items:center}
+.round:hover{background:#efe6d2}
+.dots{display:flex;gap:7px}
+.dots span{width:8px;height:8px;border-radius:50%;background:color-mix(in srgb,var(--gold) 35%,transparent)}
+.dots span.on{background:var(--gold)}
+.rsvp{background:#fffdf8;border:1.5px solid var(--gold);border-radius:8px;padding:24px clamp(16px,5vw,28px) 26px;margin-top:8px;box-shadow:0 6px 18px rgba(30,40,30,.08)}
+.field{margin-bottom:20px}
+.field label,.qlab{display:block;font-weight:600;color:var(--green);font-size:19px;margin-bottom:8px}
+input[type=text]{width:100%;font:18px/1.3 Lora,Georgia,serif;padding:15px 16px;border:1.5px solid #c9b78f;border-radius:8px;background:#fff;color:var(--ink)}
+input[type=text]:focus{outline:3px solid color-mix(in srgb,var(--green) 30%,transparent);border-color:var(--green)}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choice button{min-height:64px;padding:0 6px;border-radius:10px;border:2px solid #c9b78f;background:#fff;color:var(--ink);font:600 clamp(17px,4.7vw,20px)/1.2 Lora,Georgia,serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px}
+.choice button[aria-pressed=true].yes{background:var(--green);border-color:var(--green);color:var(--cream)}
+.choice button[aria-pressed=true].no{background:#6b5a46;border-color:#6b5a46;color:#fff}
+.choice svg{width:18px;height:18px;flex:none}
+.extra{margin-top:20px;padding-top:18px;border-top:1px dashed #d8c9a6}
+.hint{color:var(--soft);font-size:16px;margin:-4px 0 10px}
+.step{display:flex;align-items:center;gap:14px}
+.step button{width:58px;height:58px;border-radius:50%;border:2px solid var(--green);background:#fff;color:var(--green);font:600 30px/1 Lora,Georgia,serif;cursor:pointer}
+.step button:disabled{opacity:.35;cursor:default}
+.step output{min-width:2ch;text-align:center;font-size:36px;font-weight:600;color:var(--green)}
+.total{margin:12px 0 0;font-size:18px}
+.total b{color:var(--green)}
+.send{width:100%;margin-top:24px;background:var(--wine);color:#fff;min-height:60px;font-size:20px;border-radius:10px}
+.send:hover{background:#5d141b}
+.send:disabled{opacity:.7;cursor:wait}
+.err{color:#9a1c1c;font-size:17px;margin:12px 0 0}
+.err a{color:inherit}
+.done{text-align:center;padding:8px 0}
+.done .tick{width:74px;height:74px;margin:0 auto 10px;border-radius:50%;background:var(--green);display:grid;place-items:center}
+.done .tick svg{width:38px;height:38px}
+.done h3{font-size:26px;color:var(--green);margin:0 0 6px;font-weight:600}
+.done p{margin:0 0 4px}
+.linkbtn{background:none;border:0;color:var(--soft);text-decoration:underline;font:16px Lora,Georgia,serif;cursor:pointer;margin-top:14px;padding:10px}
+.note{font:14px/1.4 Mont,Arial,sans-serif;background:#fff3cd;border:1px solid #e0c46c;border-radius:6px;padding:10px 12px;margin:0 0 16px;color:#5c4a12}
+.close{text-align:center;margin-top:38px}
+.close .big{font-size:clamp(28px,7.4vw,36px);font-weight:600;color:var(--green);line-height:1.2;margin:0 0 14px}
+.close .sign{font-style:italic;color:#6e5432;margin:0}
+.phone{margin-top:22px}
+.phone a{color:var(--green);font-weight:600;font-size:22px;text-decoration:none;white-space:nowrap}
+.phone .lab{color:var(--gold);display:block;margin-bottom:4px}
+footer{text-align:center;color:#a9bba7;font:13px/1.5 Mont,Arial,sans-serif;padding:6px 16px calc(28px + env(safe-area-inset-bottom,0px))}
+@media(min-width:700px){.gal figure{flex-basis:62%}.details{margin-inline:0}}
+@media(prefers-reduced-motion:no-preference){.gal{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"></div>
+<div class="wrap">
+<main class="letter">
+  <img class="seal" src="seal.png" alt="">
+  <img class="corner c1" src="corner.png" alt=""><img class="corner c2" src="corner.png" alt="">
+  <img class="corner c3" src="corner.png" alt=""><img class="corner c4" src="corner.png" alt="">
+
+  <section aria-label="Ыҥырыы">
+    <h1 class="title">Ыҥырыы сурук</h1>
+    <div class="hero">
+      <img class="serge" src="serge.png" alt="">
+      <div class="arch"><img src="main.jpg" alt="Саввинов Владимир Иванович"></div>
+      <img class="serge" src="serge.png" alt="">
+    </div>
+    <div class="medal"><b>85</b><span>СЫЛ</span></div>
+    <div class="name"><small>Саввинов</small><strong>Владимир Иванович</strong></div>
+  </section>
+
+  <img class="vig" src="vignette.png" alt="">
+
+  <section class="text">
+    <p class="lead">Тапталлаах аҕабыт, эһэбит, <span style="white-space:nowrap">хос эһэбит</span><br><b>Саввинов Владимир Иванович</b><br>85 сааһын туолар үөрүүлээх үбүлүөйүгэр истиҥник ыҥырабыт!</p>
+    <div class="div" aria-hidden="true"><i></i></div>
+    <p class="soft">Күндү киһибит үтүө-мааны олоҕун бэлиэтээн, чугас дьонун кытта бииргэ мустан, үөрүүлээх остуол тула олорон сэһэргэһэргэ, истиҥ эҕэрдэ тыллары аныырга күүтэбит.</p>
+  </section>
+
+  <section class="details" aria-label="Күнэ, бириэмэтэ, сирэ">
+    <img class="ros" src="rosette_light.png" alt="">
+    <div class="d-row"><div class="lab">Күнэ-дьыла</div><div class="val">Ахсынньы 19 күнэ</div><div class="sub">2026 сыл</div></div>
+    <div class="d-row"><div class="lab">Бириэмэтэ</div><div class="val">17:00 ч.</div></div>
+    <div class="d-row"><div class="lab">Буолар сирэ</div><div class="val">кафе «Встреча»</div><div class="sub">ул. Советская, 53</div>
+      <div class="acts" id="mapActs" hidden><a class="btn btn-ghost" id="mapLink" href="#" target="_blank" rel="noopener">Каартаҕа көрүү</a></div>
+    </div>
+  </section>
+
+  <section aria-label="Хаартыскалар">
+    <h2>Олох суола</h2>
+    <div class="gal" id="gal" tabindex="0" aria-label="Хаартыскалар">
+      <figure><img src="p1.jpg" alt="Владимир Иванович эдэр сааһыгар" loading="lazy"></figure>
+      <figure><img src="p2.jpg" alt="Владимир Иванович үлэтигэр" loading="lazy"></figure>
+      <figure><img src="p3.jpg" alt="Владимир Иванович ысыахха" loading="lazy"></figure>
+      <figure><img src="p4.jpg" alt="Владимир Иванович сэргэ аттыгар" loading="lazy"></figure>
+      <figure><img src="p5.jpg" alt="Владимир Иванович кэргэнинээн" loading="lazy"></figure>
+    </div>
+    <div class="galnav">
+      <button class="round" id="prev" type="button" aria-label="Иннинээҕи">‹</button>
+      <div class="dots" id="dots"></div>
+      <button class="round" id="next" type="button" aria-label="Кэнниттэн">›</button>
+    </div>
+  </section>
+
+  <section id="rsvp" aria-label="Хоруй">
+    <h2>Кэлэргитин биллэриҥ</h2>
+    <p class="h2sub">Ыалдьыттары былаанныырбытыгар хоруйгут наада</p>
+    <div class="rsvp">
+      <form id="form" novalidate>
+        <p class="note" id="notConf" hidden>Форма ещё не подключена к Google Таблице — вставьте адрес скрипта в SCRIPT_URL (см. ИНСТРУКЦИЯ.md). Ответы сейчас никуда не уйдут.</p>
+        <div class="field">
+          <label for="name">Ааккыт, араспаанньаҕыт</label>
+          <input type="text" id="name" name="name" autocomplete="name" maxlength="120" placeholder="Холобур: Иванова Мария">
+        </div>
+        <span class="qlab" id="qcome">Кэлэҕит дуо?</span>
+        <div class="choice" role="group" aria-labelledby="qcome">
+          <button type="button" class="yes" id="yes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Кэлэбин</button>
+          <button type="button" class="no" id="no" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>Кэлбэппин</button>
+        </div>
+        <div class="extra" id="extra" hidden>
+          <span class="qlab" id="qextra">Эһигини кытта хас киһи кэлэр?</span>
+          <p class="hint">Бэйэҕитин ааҕымаҥ. Соҕотох кэлэр буоллаххытына — 0.</p>
+          <div class="step" role="group" aria-labelledby="qextra">
+            <button type="button" id="minus" aria-label="Аҕыйат">−</button>
+            <output id="cnt" aria-live="polite">0</output>
+            <button type="button" id="plus" aria-label="Эбии">+</button>
+          </div>
+          <p class="total">Барыта: <b id="tot">1 киһи</b></p>
+        </div>
+        <button class="btn send" id="send" type="submit">Хоруйу ыытыы</button>
+        <p class="err" id="err" role="alert" hidden></p>
+      </form>
+      <div class="done" id="done" hidden>
+        <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#f3ecdc" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3 id="doneH">Махтал!</h3>
+        <p id="doneP"></p>
+        <button class="linkbtn" id="change" type="button">Хоруйбун уларытабын</button>
+      </div>
+    </div>
+  </section>
+
+  <img class="vig flip" src="vignette.png" alt="">
+
+  <section class="close">
+    <p class="big">Кэлэргитин ис сүрэхпититтэн күүтэбит!</p>
+    <p class="sign">Убаастабылы кытта,<br>оҕолоро уонна сиэннэрэ</p>
+    <div class="phone"><span class="lab">Билсэр төлөпүөн</span><a href="tel:+79142285235">+7 914 228-52-35</a></div>
+  </section>
+</main>
+</div>
+<footer>Ахсынньы 19, 2026 · кафе «Встреча»</footer>
+
+<script>
+{
+  /* ====== НАСТРОЙКИ — меняются здесь ====== */
+  // 1) Адрес веб-приложения Google Apps Script (заканчивается на /exec). См. ИНСТРУКЦИЯ.md
+  const SCRIPT_URL = 'ВСТАВЬТЕ_СЮДА_АДРЕС_СКРИПТА';
+  // 2) Для кнопки «Каартаҕа көрүү»: город/село + адрес. Пусто = кнопки не будет.
+  const MAP_QUERY = '';  // например: 'Якутск, ул. Советская, 53, кафе Встреча'
+  const MAX_EXTRA = 10;
+  /* ======================================== */
+
+  const $ = id => document.getElementById(id);
+  const configured = /^https:\/\/script\.google\.com\/.+\/exec$/.test(SCRIPT_URL.trim());
+  if (!configured) $('notConf').hidden = false;
+  if (MAP_QUERY.trim()) {
+    $('mapLink').href = 'https://yandex.ru/maps/?text=' + encodeURIComponent(MAP_QUERY.trim());
+    $('mapActs').hidden = false;
+  }
+
+  // ---- gallery ----
+  const gal = $('gal'), figs = [...gal.children], dots = $('dots');
+  dots.innerHTML = figs.map(() => '<span></span>').join('');
+  const cur = () => { const c = gal.scrollLeft + gal.clientWidth / 2; let b = 0, d = 1e9; figs.forEach((f, i) => { const m = f.offsetLeft + f.offsetWidth / 2, dd = Math.abs(m - c); if (dd < d) { d = dd; b = i; } }); return b; };
+  const mark = () => { const i = cur(); [...dots.children].forEach((s, k) => s.classList.toggle('on', k === i)); };
+  const go = i => figs[Math.max(0, Math.min(figs.length - 1, i))].scrollIntoView({ inline: 'center', block: 'nearest' });
+  $('prev').onclick = () => go(cur() - 1);
+  $('next').onclick = () => go(cur() + 1);
+  gal.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur() - 1); } if (e.key === 'ArrowRight') { e.preventDefault(); go(cur() + 1); } });
+  gal.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
+  mark();
+
+  // ---- RSVP ----
+  const KEY = 'ehe85_rsvp';
+  let coming = null, extra = 0, sending = false;
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } };
+  const save = v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} };
+  const uid = () => (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2));
+  const people = n => n + ' киһи';
+
+  function setComing(v) {
+    coming = v;
+    $('yes').setAttribute('aria-pressed', v === true);
+    $('no').setAttribute('aria-pressed', v === false);
+    $('extra').hidden = v !== true;
+    hideErr();
+  }
+  function setExtra(n) {
+    extra = Math.max(0, Math.min(MAX_EXTRA, n));
+    $('cnt').textContent = extra;
+    $('tot').textContent = people(extra + 1);
+    $('minus').disabled = extra === 0;
+    $('plus').disabled = extra === MAX_EXTRA;
+  }
+  function showErr(msg, withPhone) {
+    const e = $('err'); e.textContent = msg;
+    if (withPhone) { e.append(' '); const a = document.createElement('a'); a.href = 'tel:+79142285235'; a.textContent = '+7 914 228-52-35'; e.append(a); }
+    e.hidden = false;
+  }
+  function hideErr() { $('err').hidden = true; }
+  function showDone(r) {
+    $('form').hidden = true; $('done').hidden = false;
+    $('doneH').textContent = r.coming ? 'Махтал! Эһигини күүтэбит' : 'Махтал хоруйгут иһин!';
+    $('doneP').textContent = r.coming
+      ? r.name + ', хоруйгут тиийдэ: кэлэҕит, барыта ' + people(r.extra + 1) + '.'
+      : r.name + ', хоруйгут тиийдэ. Эһигини саныахпыт!';
+  }
+
+  $('yes').onclick = () => setComing(true);
+  $('no').onclick = () => setComing(false);
+  $('minus').onclick = () => setExtra(extra - 1);
+  $('plus').onclick = () => setExtra(extra + 1);
+  $('change').onclick = () => {
+    const r = load() || {};
+    $('done').hidden = true; $('form').hidden = false;
+    $('name').value = r.name || ''; setComing(typeof r.coming === 'boolean' ? r.coming : null); setExtra(r.extra || 0);
+    $('name').focus();
+  };
+
+  async function post(payload) {
+    const body = JSON.stringify(payload);
+    try {
+      const r = await fetch(SCRIPT_URL, { method: 'POST', body, redirect: 'follow' });
+      const j = await r.json();
+      if (!j.ok) throw Object.assign(new Error(j.error || 'server'), { server: true });
+      return;
+    } catch (e) {
+      if (e.server) throw e;
+      // Если браузер не дал прочитать ответ (CORS), отправляем ещё раз «вслепую».
+      // Повтор не создаст дубль: скрипт обновляет строку с тем же id.
+      await fetch(SCRIPT_URL, { method: 'POST', body, mode: 'no-cors' });
+    }
+  }
+
+  $('form').addEventListener('submit', async e => {
+    e.preventDefault();
+    if (sending) return;
+    const name = $('name').value.trim().replace(/\s+/g, ' ');
+    if (!name) { showErr('Ааккытын суруйуҥ.'); $('name').focus(); return; }
+    if (coming === null) { showErr('«Кэлэбин» эбэтэр «Кэлбэппин» диэни баттааҥ.'); return; }
+    if (!configured) { showErr('Форма ещё не подключена (нет SCRIPT_URL). Пока можно позвонить:', true); return; }
+    const prev = load();
+    const rec = { id: (prev && prev.id) || uid(), name, coming, extra: coming ? extra : 0 };
+    sending = true; hideErr();
+    const btn = $('send'); btn.disabled = true; btn.textContent = 'Ыытыллар…';
+    try {
+      await post({ id: rec.id, name: rec.name, coming: rec.coming ? 'yes' : 'no', extra: rec.extra });
+      save(rec); showDone(rec);
+    } catch (err) {
+      showErr('Ыытыллыбата. Интернеккитин көрөн баран хатылааҥ, эбэтэр эрийиҥ:', true);
+    } finally {
+      sending = false; btn.disabled = false; btn.textContent = 'Хоруйу ыытыы';
+    }
+  });
+
+  setExtra(0);
+  const saved = load();
+  if (saved && saved.name) showDone(saved);
+}
+</script>
+</body>
+</html>
