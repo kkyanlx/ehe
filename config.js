@@ -1,8 +1,5 @@
-// ===== НАСТРОЙКИ САЙТА =====
-// 1) Адрес веб-приложения Google Apps Script (заканчивается на /exec), между кавычками:
 window.EHE_CONFIG = {
-  SCRIPT_URL: 'ВСТАВЬТЕ_СЮДА_АДРЕС_СКРИПТА',
+  SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbz_vhlTPHa_YnzjFbGehrvF-4k61wBm_uWSVSJiGEpsd5BLGMSYhlRVeaWHqfVhjh0l/exec',
 
-  // 2) Для кнопки «Каартаҕа көрүү»: город/село + адрес. Оставьте '' — кнопки не будет.
-  MAP_QUERY: ''   // например: 'Якутск, ул. Советская, 53, кафе Встреча'
+  MAP_QUERY: 'Якутск, ул. Советская, 53, кафе Встреча'
 };
